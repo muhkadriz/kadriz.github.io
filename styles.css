@@ -206,6 +206,28 @@ h2 {
   color: var(--muted);
 }
 
+.blog-post {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1.2rem, 3vw, 2.5rem);
+}
+
+.blog-post p:last-child { margin-bottom: 0; }
+.blog-post figure { margin: 0; }
+
+.blog-post img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.blog-post figcaption {
+  margin-top: 0.55rem;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
 .about {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -264,7 +286,7 @@ h2 {
   .hero { min-height: 29rem; }
   .hero::after { background: linear-gradient(180deg, #0002, #000c 70%, #000e); }
   .hero-image { object-position: 54% center; }
-  .project-grid, .about { grid-template-columns: minmax(0, 1fr); }
+  .project-grid, .about, .blog-post { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 36rem) {
